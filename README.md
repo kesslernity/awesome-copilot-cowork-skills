@@ -4,7 +4,7 @@
 
 > **Now generally available (16 June 2026).** [Copilot Cowork is GA worldwide](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/) for Microsoft 365 Copilot customers. You need a paid M365 Copilot licence, and Cowork is **off by default**: an admin enables it and chooses who gets access. On top of the licence, Cowork is billed **usage-based in Copilot Credits** (pay-as-you-go is $0.01 per credit); see [Pricing & cost (GA)](#pricing--cost-ga). Anthropic's Opus 4.8 and Sonnet 4.6 are the models at GA. This is a community library, not affiliated with or endorsed by Microsoft.
 
-[![GitHub stars](https://img.shields.io/github/stars/kesslernity/awesome-copilot-cowork-skills?style=flat-square)](https://github.com/kesslernity/awesome-copilot-cowork-skills/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/kesslernity/awesome-copilot-cowork-skills?style=flat-square)](https://github.com/kesslernity/awesome-copilot-cowork-skills)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Format: Agent Skills open standard](https://img.shields.io/badge/format-Agent%20Skills%20open%20standard-blue.svg)](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development)
 
