@@ -40,7 +40,7 @@ Three community-reported gotchas, in the order they usually bite:
 2. **Discovery happens at the start of a conversation.** A conversation that is already open will not see a skill you just added. Start a new one.
 3. **OneDrive sync delay.** Cowork reads OneDrive and SharePoint files only, never local device files. If you copied the folder into your synced OneDrive folder in Explorer or Finder, wait for the sync to finish (check the OneDrive icon) before starting that new conversation; until the files reach OneDrive itself, Cowork cannot see them.
 
-Also confirm the folder name exactly matches the `name` field inside `SKILL.md`, and that the frontmatter contains exactly `name` and `description` and nothing else. The full install steps are in the README's [Install in 60 Seconds](README.md#install-in-60-seconds).
+Also confirm the folder name exactly matches the `name` field inside `SKILL.md`, and that the frontmatter contains exactly `name` and `description` and nothing else. The full install steps are in the README's [Install a Skill](README.md#install-a-skill).
 
 ## The skill is installed but Cowork answers without it. What do I check?
 
@@ -52,7 +52,7 @@ Five checks, in this order:
 4. **Use a laptop or desktop.** Microsoft's wording is "Custom skills aren't supported in Cowork on mobile platforms".
 5. **Keep clear of built-in names.** If you copied and renamed a skill, check the new name is not one a built-in skill already uses: built-ins take naming priority. Rename the folder and the `name` field together, since they must match.
 
-Optional, paid: if you are rewriting a skill's instructions and it still does not behave, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=faq&utm_campaign=cowork_repo&utm_content=design_guide_faq), $19, covers the design patterns and failure modes behind the instruction files in this repo. None of the checks above needs it. I am the author and the seller.
+Optional, paid: if you are rewriting a skill's instructions and it still does not behave, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=faq&utm_campaign=cowork_repo&utm_content=design_guide_faq), $19, covers twelve patterns for writing an instruction block, and the failure modes behind each one. None of the checks above needs it. I am the author and the seller.
 
 ## Can Cowork really lose my skills folder?
 
