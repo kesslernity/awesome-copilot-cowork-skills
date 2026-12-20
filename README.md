@@ -50,6 +50,7 @@ Sixteen reviewers, each reading your document the way that executive would. Each
 |---|---|---|---|
 | [Meeting prep one-pager](skills/meetings/meeting-prep-onepager/) | A one-page Word brief for your next meeting | "Prep me for my next meeting" | [zip](https://github.com/kesslernity/awesome-copilot-cowork-skills/raw/main/dist/zips/meeting-prep-onepager.zip) |
 | [Transcript to actions](skills/meetings/transcript-to-actions/) | A list of actions, tasks in To Do or Planner once you confirm, and draft follow-up emails to each owner | "Turn this transcript into action items and follow-up emails" | [zip](https://github.com/kesslernity/awesome-copilot-cowork-skills/raw/main/dist/zips/transcript-to-actions.zip) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Productivity | - |
 
 ### Start your day
 
